@@ -1,0 +1,19 @@
+name: SimpleTPAPlugin
+main: zen.mc.Main
+version: 2.0
+api-version: 1.21.5
+author: zen
+description: A simple teleport request plugin.
+commands:
+  tpa:
+    description: Send a teleport request to another player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept
+  tpahere:
+    description: Teleport the player to where you are.
+    usage: /tpahere
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny

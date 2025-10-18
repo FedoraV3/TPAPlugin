@@ -1,0 +1,5 @@
+# in seconds, time here how long you want a tpa to last
+tpa-timeout: "60"
+
+# debug mode for developers
+debug-mode: false
